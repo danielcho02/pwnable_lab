@@ -1,7 +1,13 @@
+# 확장자 없는 파일 = 문제 바이너리 (풀이·라이트업만 커밋한다)
+# 이 블록은 맨 위에 둬야 한다: 아래 규칙들이 *.* 재포함을 다시 덮어쓴다
+*
+!*/
+!*.*
+
 *:Zone.Identifier
 core
 core.*
-**pycache**/
+__pycache__/
 .pytest_cache/
 .DS_Store
 
@@ -29,3 +35,46 @@ flag.txt
 # libc 등 배포 공유 라이브러리
 *.so
 *.so.[0-9]*
+
+# 문제 배포 파일
+*.exe
+*.bin
+*.enc
+*.raw
+*.ttx
+*.otf
+*.out
+libc_extract/
+flag*.txt
+flag.png
+flag.jpg
+flag.jpg.*
+
+# 웹 문제 서버 소스·정적 파일
+deploy/
+static/
+templates/
+*.map
+*.woff
+*.woff2
+*.ttf
+*.eot
+
+# 로컬 전용
+prompt.txt
+.venv/
+.claude/
+.codex
+
+# 문제 배포 소스 (풀이만 커밋)
+*.c
+*.cpp
+*.php
+*.js
+*.html
+package.json
+
+# 배포 소스가 .py인 경우 (문제 원본, 솔버 아님)
+chall.py
+prob.py
+web_hacking/*/app.py
